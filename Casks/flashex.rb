@@ -1,8 +1,8 @@
 cask "flashex" do
   # version and sha256 are written by scripts/update-cask.sh from dist/<version>/
   # in the (private) source repository; do not edit them by hand.
-  version "0.7.10"
-  sha256 "bb92a0b7cfd235d6642d91c463d53a0b6ef6f0954e107c415796c722959012eb"
+  version "0.7.11"
+  sha256 "71c75d4fc2bcca3207922b0981d13e7e4e74b4ef2cc5816c48eabb8333cbd682"
 
   url "https://github.com/palo-kunovsky-flash/flashex-app/releases/download/v#{version}/Flashex-#{version}.dmg"
   name "Flashex"
